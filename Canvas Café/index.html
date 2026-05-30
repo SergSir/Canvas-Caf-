@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canvas | Premium Loft & Art Rooms</title>
+  <meta name="description" content="Премиальный лофт-ресторан и уникальные арт-комнаты. Искусство, высокая кухня и спешиалти-кофе." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="CANVAS" style="--logo-size:100px; --logo-text-size:1.6rem; --logo-gap:12px;"><img src="logo.svg" alt="Логотип CANVAS" class="logo-img logo-transparent"><span class="logo-text">CANVAS</span></a>
+      <nav class="main-nav" aria-label="Главная навигация">
+        <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="#about">Концепция</a></li>
+          <li><a href="#rooms">Комнаты</a></li>
+          <li><a href="#menu">Меню</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#loyalty">Привилегии</a></li>
+        </ul>
+      </nav>
+      <a href="#booking" class="btn btn-primary btn-header">Резерв</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner fade-in-up">
+        <div class="hero-content">
+          <p class="eyebrow">Art & Fine Dining</p>
+          <h1 id="hero-title">Искусство, в котором<br>можно жить</h1>
+          <p class="hero-subtitle">
+            Премиальный лофт-ресторан, объединяющий авторскую кухню, спешиалти-кофе и закрытые тематические комнаты в стиле великих эпох искусства.
+          </p>
+          <div class="hero-actions">
+            <a href="#rooms" class="btn btn-primary">Выбрать комнату</a>
+            <a href="#menu" class="btn btn-ghost">Посмотреть меню</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt" aria-labelledby="about-title">
+      <div class="container">
+        <div class="split-content">
+          <div class="text-side fade-in-up">
+            <h2 id="about-title" class="section-title">Атмосфера Лофта</h2>
+            <p class="section-lead">
+              Главный зал Canvas — это просторное историческое здание с высокими потолками, кирпичной кладкой и бархатной мебелью.
+            </p>
+            <p class="p-regular">Здесь эстетика классического лофта встречается с современным искусством. Мы предлагаем гостям не просто ужин, а эстетический опыт: картины на стенах меняются каждый месяц, а блюда подаются как произведения искусства.</p>
+            <a href="#booking" class="btn btn-ghost mt-4">Резерв стола в лофте</a>
+          </div>
+          <div class="img-side fade-in-up hover-scale-img">
+            <img class="split-img" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/5b0ed0feb2e9c7a865eee62b9189a0a24f4157e7.jpg" alt="Главный зал ресторана в стиле лофт" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rooms" class="section" aria-labelledby="rooms-title">
+      <div class="container">
+        <h2 id="rooms-title" class="section-title fade-in-up">Приватные Арт-Комнаты</h2>
+        <p class="section-lead fade-in-up">Каждый зал — это уникальная атмосфера. Нажмите на карточку, чтобы узнать больше и перейти на страницу комнаты.</p>
+
+        <div class="grid grid-3">
+
+          <a href="room-pop-art.html" class="room-card fade-in-up">
+            <div class="card-img-wrapper"><img class="room-img" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/6543454d0ebd593fd300458b1870d50bb3ae0c8a.jpg" alt="Pop-art Studio" /></div>
+            <div class="room-info">
+              <h3>Pop-art Studio</h3>
+              <p>Яркие цвета, комиксы, динамика.</p>
+            </div>
+          </a>
+
+          <a href="room-dark-academia.html" class="room-card fade-in-up">
+            <div class="card-img-wrapper"><img class="room-img" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/2b114f6948242e2a36798e6f8f52b3f6aabb76db.jpg" alt="Dark Academia" /></div>
+            <div class="room-info">
+              <h3>Dark Academia</h3>
+              <p>Кожаные кресла, книги, тайны и полумрак.</p>
+            </div>
+          </a>
+
+          <a href="room-neo-cyberpunk.html" class="room-card fade-in-up">
+            <div class="card-img-wrapper"><img class="room-img" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/eda48fa304e4074925028deb5e627d47e015bcfc.jpg" alt="Neo-Cyberpunk" /></div>
+            <div class="room-info">
+              <h3>Neo-Cyberpunk</h3>
+              <p>Неоновые вывески и футуризм.</p>
+            </div>
+          </a>
+
+          <a href="room-surrealism.html" class="room-card fade-in-up">
+            <div class="card-img-wrapper"><img class="room-img" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/025b289e9f44c6ee996f7499e904339c62cdac5f.jpg" alt="Surrealism" /></div>
+            <div class="room-info">
+              <h3>Surrealism</h3>
+              <p>Сны Сальвадора Дали наяву.</p>
+            </div>
+          </a>
+
+          <a href="room-art-nouveau.html" class="room-card fade-in-up">
+            <div class="card-img-wrapper"><img class="room-img" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/817d305756461be1505e633ba384935a0497f1f4.jpg" alt="Art Nouveau" /></div>
+            <div class="room-info">
+              <h3>Art Nouveau</h3>
+              <p>Романтика Парижа, плавные линии и витражи.</p>
+            </div>
+          </a>
+
+          <a href="room-zen-minimal.html" class="room-card fade-in-up">
+            <div class="card-img-wrapper"><img class="room-img" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/a0a673cdfbb96e8ae514248a8183c88bf96ec597.jpg" alt="Zen Minimal" /></div>
+            <div class="room-info">
+              <h3>Zen Minimal</h3>
+              <p>Бетон, дерево, чистота форм. Спокойствие.</p>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-alt" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title" class="section-title fade-in-up">Галерея Пространства</h2>
+        <p class="section-lead fade-in-up">Нажмите на фото, чтобы увеличить.</p>
+        <div class="photo-gallery fade-in-up">
+          <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/5b0ed0feb2e9c7a865eee62b9189a0a24f4157e7.jpg" alt="Gallery 1" class="gallery-img">
+          <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/6d2d6144bb1e9407061b7b6fb8457c26cd736479.jpg" alt="Gallery 2" class="gallery-img">
+          <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/8bb7ba7592a8262466db1c04b4e0c3bc101fb976.jpg" alt="Gallery 3" class="gallery-img">
+          <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/1891752a7343bb6ba3e49316215399f8628e3792.jpg" alt="Gallery 4" class="gallery-img">
+          <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/556354e5b457e1c8ffebcbb230037f443bbcca26.jpg" alt="Gallery 5" class="gallery-img">
+          <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/a0a673cdfbb96e8ae514248a8183c88bf96ec597.jpg" alt="Gallery 6" class="gallery-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section" aria-labelledby="menu-title">
+      <div class="container">
+        <h2 id="menu-title" class="section-title fade-in-up">Меню a la carte</h2>
+        <p class="section-lead fade-in-up">Изысканная подача, редкие ингредиенты и лучшая винная карта.</p>
+        <div class="grid grid-3">
+          <article class="menu-card fade-in-up" data-detail-img="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/1891752a7343bb6ba3e49316215399f8628e3792.jpg" data-detail-title="Raf «Canvas»" data-detail-text="Мягкий раф с миндалём, трюфельным медом и солёной карамелью. Подается с авторским латте-артом." data-detail-meta="Цена: 650 ₽">
+            <div class="card-img-wrapper"><img class="feature-image" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/1891752a7343bb6ba3e49316215399f8628e3792.jpg" alt="Раф с латте-артом" /></div>
+            <h3>Signature Raf</h3>
+            <p>С миндалём и трюфельным медом.</p>
+            <p class="price">650 ₽</p>
+          </article>
+          <article class="menu-card fade-in-up" data-detail-img="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/556354e5b457e1c8ffebcbb230037f443bbcca26.jpg" data-detail-title="Завтрак эстета" data-detail-text="Яйцо-пашот, краб, крем-сыр на домашней бриоши. Украшается съедобным золотом и микрозеленью." data-detail-meta="Цена: 1200 ₽">
+            <div class="card-img-wrapper"><img class="feature-image" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/556354e5b457e1c8ffebcbb230037f443bbcca26.jpg" alt="Завтрак в ресторане" /></div>
+            <h3>Завтрак Эстета</h3>
+            <p>Пашот, краб, бриошь и золото.</p>
+            <p class="price">1 200 ₽</p>
+          </article>
+          <article class="menu-card fade-in-up" data-detail-img="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/3bf929b58d5e8d835958b1d7f13d1b66aaf29827.jpg" data-detail-title="Basque cheesecake" data-detail-text="Обожжённый баскский чизкейк со стручковой ванилью, подается с ягодным кули." data-detail-meta="Цена: 750 ₽">
+            <div class="card-img-wrapper"><img class="feature-image" src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/3bf929b58d5e8d835958b1d7f13d1b66aaf29827.jpg" alt="Десерты" /></div>
+            <h3>Basque Cheesecake</h3>
+            <p>Со стручковой ванилью и ягодным кули.</p>
+            <p class="price">750 ₽</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="loyalty" class="section section-alt" aria-labelledby="loyalty-title">
+      <div class="container">
+        <h2 id="loyalty-title" class="section-title fade-in-up">Клубные Привилегии</h2>
+        <div class="loyalty-grid fade-in-up">
+          <div class="loyalty-card">
+            <h3>Canvas Club</h3>
+            <p>Премиальная цифровая карта постоянного гостя. Накапливайте визиты и получайте комплименты от шефа.</p>
+            <button class="btn btn-primary mt-2" type="button" id="register-loyalty">Получить карту</button>
+          </div>
+          <div class="loyalty-card">
+            <h3>Привилегии</h3>
+            <ul class="loyalty-list">
+              <li>Закрытые дегустации.</li>
+              <li>Приоритетная бронь арт-комнат без депозита.</li>
+              <li>Доступ в VIP-зону.</li>
+            </ul>
+            <button class="btn btn-ghost mt-2" type="button" id="open-profile">Мой профиль</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+        <section id="booking" class="section" aria-labelledby="booking-title">
+      <div class="container booking-grid">
+        <div>
+          <h2 id="booking-title" class="section-title">Резерв</h2>
+          <p class="section-lead">
+            Забронируйте столик в общем зале или одну из арт-комнат.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Адрес:</strong> Галерейный переулок, 10</li>
+            <li><strong>Телефон:</strong> +7 916 459 30 87</li>
+            <li><strong>Часы:</strong> 12:00–00:00</li>
+          </ul>
+        </div>
+
+        <form class="booking-form" id="booking-form" novalidate>
+          <div class="form-group">
+            <label for="space">Пространство</label>
+            <select id="space" name="space">
+              <option>Основной зал Лофта</option>
+              <option>Комната «Pop-art Studio»</option>
+              <option>Комната «Dark Academia»</option>
+              <option>Комната «Neo-Cyberpunk»</option>
+              <option>Комната «Surrealism»</option>
+              <option>Комната «Art Nouveau»</option>
+              <option>Комната «Zen Minimal»</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" required placeholder="Ваше имя" />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Телефон</label>
+            <input type="text" id="phone" name="phone" required placeholder="Телефон для связи" />
+          </div>
+
+          <div class="form-group">
+            <label for="date">Дата визита</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="guests">Количество гостей</label>
+            <input type="number" id="guests" name="guests" min="1" max="10" value="2" />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Подтвердить резерв</button>
+          <p class="form-success" id="booking-success"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Canvas Café. Premium Loft & Art Rooms.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX GALLERY -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close">&times;</button>
+    <img src="" alt="Gallery Image" class="lightbox-img" id="lightbox-img">
+  </div>
+
+  <!-- MENU DETAIL MODAL -->
+  <div class="modal" id="detail-modal" aria-hidden="true">
+    <div class="modal-overlay" data-modal-close></div>
+    <div class="modal-dialog" role="dialog">
+      <button class="modal-close" type="button" data-modal-close>×</button>
+      <img id="modal-img" src="" alt="Детальное изображение" style="width:100%; height:300px; object-fit:cover; border-radius:4px; margin-bottom:20px; display:none;">
+      <h2 id="modal-title" class="section-title" style="margin-bottom:10px;">Подробности</h2>
+      <p id="modal-text"></p>
+      <div class="modal-meta" id="modal-meta"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="auth-modal" aria-hidden="true">
+    <div class="modal-overlay" data-auth-close></div>
+    <div class="modal-dialog" role="dialog">
+      <button class="modal-close" type="button" data-auth-close>×</button>
+      <h2 id="auth-title" class="section-title">Canvas Club</h2>
+      <form id="auth-form" class="mt-4"><div class="form-group"><input type="email" required placeholder="Email"></div><div class="form-group"><input type="password" required placeholder="Пароль"></div><button type="submit" class="btn btn-primary btn-full">Войти</button><p id="auth-success" class="form-success"></p></form>
+    </div>
+  </div>
+
+  <div class="modal" id="profile-modal" aria-hidden="true">
+    <div class="modal-overlay" data-profile-close></div>
+    <div class="modal-dialog profile-dialog" role="dialog">
+      <button class="modal-close" type="button" data-profile-close>×</button>
+      <h2 class="section-title">Профиль гостя</h2>
+      <div class="profile-grid">
+        <div class="profile-card">
+          <h3>Статус: Золотой</h3>
+          <div class="stamp-track"><span class="stamp filled"></span><span class="stamp filled"></span><span class="stamp filled"></span><span class="stamp filled"></span><span class="stamp filled"></span><span class="stamp filled"></span><span class="stamp filled"></span><span class="stamp filled"></span><span class="stamp"></span><span class="stamp"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
